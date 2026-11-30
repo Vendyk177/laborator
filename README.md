@@ -1,0 +1,2 @@
+# laborator
+Lucrare de laborator
